@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mother to Mother – Context and Characters – Whiteboard</title>
+  <style>
+    body { background:#dcdcdc; font-family:'Segoe UI',sans-serif; display:flex; justify-content:center; padding:50px; }
+    .whiteboard { width:960px; background:#fff; border:30px solid #c0c0c0; border-radius:12px; box-shadow:20px 20px 40px rgba(0,0,0,.6); padding:40px; position:relative; }
+    .section { margin-bottom:40px; border-bottom:6px solid #000; padding-bottom:15px; }
+    h1 { color:#0074a8; text-align:center; margin:0 0 24px; }
+    h2 { color:#0074a8; margin:0 0 12px; }
+    p, li, pre { font-size:20px; line-height:1.9; color:#333; white-space:pre-wrap; }
+    ul, ol { padding-left:22px; }
+    .hint { font-size:14px; color:#555; font-style:italic; margin-top:6px; }
+    .button { display:inline-block; padding:10px 20px; background:#005b96; color:#fff; text-decoration:none; border-radius:8px; font-weight:700; margin-top:12px; transition:transform .2s, background .2s; }
+    .button:hover { transform:scale(1.05); background:#0090d1; }
+    .dialogue-box.mindmap-box, .dialogue-box.info-box { position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); background:#fff; padding:40px 50px; border:3px solid #0074a8; border-radius:12px; width:95vw; height:90vh; z-index:2000; display:none; box-shadow:0 0 40px rgba(0,0,0,.6); overflow:auto; }
+    .dialogue-box { position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); background:#fff; padding:26px 28px; border:2px solid #0074a8; border-radius:12px; max-width:960px; z-index:2000; display:none; box-shadow:0 0 20px rgba(0,0,0,.5); max-height:85vh; overflow:auto; }
+    .close-btn { float:right; cursor:pointer; font-size:18px; color:#444; background:#eee; padding:4px 10px; border-radius:6px; margin-top:-10px; }
+  </style>
+  <script>
+    function showBox(id){ const box=document.getElementById(id); if(box) box.style.display='block'; }
+    function hideBox(id){ const box=document.getElementById(id); if(box) box.style.display='none'; }
+  </script>
+</head>
+<body>
+  <div class="whiteboard">
+    <h1>Mother to Mother – Context and Characters</h1>
+
+    <div class="section">
+      <h2>Date</h2>
+      <p>3 November 2025</p>
+    </div>
+
+    <div class="section">
+      <h2>Topic</h2>
+      <p>Mother to Mother – Context and Characters</p>
+    </div>
+
+    <div class="section">
+      <h2>Lesson Objectives (SWBAT)</h2>
+      <ol>
+        <li>Describe the main characters in <em>Mother to Mother</em>.</li>
+        <li>Explain the background in the novel and identify key themes.</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>PDN (Please Do Now)</h2>
+      <ol>
+        <li>Can children be blamed for how they are due to the environment they grew up in?</li>
+        <li>Does family or society shape a person?</li>
+      </ol>
+    </div>
+
+    <div class="section">
+      <h2>See It</h2>
+      <button class="button" onclick="showBox('seeItInfo')">View Discussion Prompt</button>
+    </div>
+
+    <div id="seeItInfo" class="dialogue-box">
+      <span class="close-btn" onclick="hideBox('seeItInfo')">✖</span>
+      <h3>See It – Discussion Prompt</h3>
+      <p>Look at the cover of <em>Mother to Mother</em>. What do you think the book is about?</p>
+    </div>
+
+    <div class="section">
+      <h2>Name It (Identify Characters & Context)</h2>
+      <ul>
+        <li><strong>Mandisa</strong> <button class="button" onclick="showBox('mandisaInfo')">Click Me</button></li>
+        <li><strong>Mxolisi</strong> <button class="button" onclick="showBox('mxolisiInfo')">Click Me</button></li>
+        <li><strong>Amy Biehl</strong> <button class="button" onclick="showBox('amyInfo')">Click Me</button></li>
+        <li><strong>Mandisa’s Mother</strong> <button class="button" onclick="showBox('motherInfo')">Click Me</button></li>
+        <li><strong>Community</strong> <button class="button" onclick="showBox('communityInfo')">Click Me</button></li>
+      </ul>
+    </div>
+
+    <!-- Character Information Boxes -->
+    <div id="mandisaInfo" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('mandisaInfo')">✖</span>
+      <h3>Mandisa – Character Information</h3>
+      <p>Mandisa is the mother of Mxolisi, the young man involved in Amy Biehl’s death. She narrates the novel as a letter to Amy’s mother, expressing her guilt, grief, and helplessness. Through Mandisa’s story, readers see how poverty, apartheid, and systemic injustice shaped her son’s fate. She blames society and history as much as herself, embodying the pain and struggle of South African women who lost control of their children’s futures.</p>
+      <p>Mandisa’s experiences also reveal the deep emotional and psychological scars left by racial segregation. Her displacement from Blouvlei and relocation to Guguletu uprooted her identity and community bonds, forcing her into survival mode. She becomes a mother figure symbolizing endurance under oppression, yet she also represents how mothers bear the burden of their children’s actions even when those actions are shaped by forces beyond their control.</p>
+    </div>
+
+    <div id="mxolisiInfo" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('mxolisiInfo')">✖</span>
+      <h3>Mxolisi – Character Information</h3>
+      <p>Mxolisi, Mandisa’s son, represents the ‘lost generation’—children born into apartheid’s violence and oppression. Though intelligent and sensitive as a boy, he becomes hardened by the environment of township brutality. He acts out of anger and confusion, a product of his circumstances. His actions are tragic, showing how systemic hatred corrupts innocence.</p>
+      <p>Mxolisi’s journey also embodies a cycle of trauma. After witnessing and enduring violence throughout his life, he internalizes the rage of a community that has been denied justice. His killing of Amy Biehl is both personal and political—an expression of despair rather than hatred for an individual. Through him, the novel critiques how society abandons its youth, pushing them into violence instead of healing.</p>
+    </div>
+
+    <div id="amyInfo" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('amyInfo')">✖</span>
+      <h3>Amy Biehl – Character Information</h3>
+      <p>Amy Biehl is a young American student working in South Africa to promote peace and equality. She is idealistic, compassionate, and determined to understand the struggles of black South Africans. Her tragic death reflects the deep misunderstanding and mistrust between racial groups during the final years of apartheid. Amy’s character symbolizes hope for reconciliation, though her death underscores the ongoing pain of the past.</p>
+      <p>Her presence in the story also forces readers to confront issues of privilege and empathy. Amy’s intentions are pure, but her outsider perspective limits her understanding of the lived experiences of those she wishes to help. Her death becomes a metaphor for the fragile nature of reconciliation—how easily goodwill can be crushed by years of systemic inequality and anger.</p>
+    </div>
+
+    <div id="motherInfo" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('motherInfo')">✖</span>
+      <h3>Mandisa’s Mother – Character Information</h3>
+      <p>Mandisa’s mother represents the older generation of black South African women. She is traditional, wise, and cautious, having seen the hardships caused by apartheid. She warned Mandisa about making poor choices and feared the future her daughter faced. Her guilt and sorrow mirror Mandisa’s, showing the generational weight of struggle and regret.</p>
+      <p>She stands as a symbol of the moral and cultural values that apartheid eroded. Her relationship with Mandisa highlights the conflict between old and new ways of life—the loss of respect for elders and community cohesion under modern pressures. Despite her flaws, she embodies resilience and the yearning for stability amidst political and social chaos.</p>
+    </div>
+
+    <div id="communityInfo" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('communityInfo')">✖</span>
+      <h3>Community – Character Information</h3>
+      <p>The community in Guguletu represents the collective trauma of apartheid. The residents are oppressed, impoverished, and trapped in cycles of anger and violence. While they yearn for freedom and dignity, their daily struggles often push them toward resentment and hopelessness. The community’s condition helps explain the tragedy at the heart of the novel, showing how societal forces shape individuals’ actions.</p>
+      <p>At the same time, the community serves as a reflection of both suffering and solidarity. Neighbours share pain, stories, and resilience, creating a sense of belonging amid chaos. Yet this same closeness can fuel mob mentality when anger boils over. Through Guguletu’s streets and voices, the novel paints a vivid portrait of how apartheid fractured not just individuals but entire communities, leaving generational scars that outlast political change.</p>
+    </div>
+
+    <div class="section">
+      <h2>Do It</h2>
+      <p><strong>In groups of four</strong>, choose one character and discuss:</p>
+      <ol>
+        <li>What motivates this person?</li>
+        <li>What pressures do they face in their environment?</li>
+        <li>What emotions do we feel toward them?</li>
+      </ol>
+      <button class="button" onclick="showBox('characterHelp')">Character Reference Guide</button>
+    </div>
+
+    <div id="characterHelp" class="dialogue-box info-box">
+      <span class="close-btn" onclick="hideBox('characterHelp')">✖</span>
+      <h3>Character Reference Guide</h3>
+      <ul>
+        <li><strong>Mandisa:</strong> Feels guilt for her son’s actions but blames systemic injustice. Represents mothers burdened by societal failure.</li>
+        <li><strong>Mxolisi:</strong> Lost youth shaped by oppression and trauma, acting out of confusion and anger.</li>
+        <li><strong>Amy Biehl:</strong> Symbol of reconciliation and idealism, tragically misunderstood by those she wished to help.</li>
+        <li><strong>Mandisa’s Mother:</strong> Voice of warning and tradition; burdened by guilt and regret for her daughter’s life path.</li>
+        <li><strong>Community:</strong> Embodies social decay under apartheid; cycles of poverty, violence, and hopelessness.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Do It Again</h2>
+      <p><strong>Individually:</strong> If you were Mandisa’s mother, what would you want Amy’s mother to understand?</p>
+      <p>Answer in 3–5 sentences.</p>
+    </div>
+
+    <div class="section">
+      <h2>Independent Practice</h2>
+      <p>Finish and polish your 3–5 sentence response.</p>
+    </div>
+  </div>
+</body>
+</html>
